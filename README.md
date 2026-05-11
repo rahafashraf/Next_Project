@@ -1,13 +1,12 @@
-# 🛍️ E-Commerce App
+# 🛍️ E-Shop App
 
 A modern and scalable e-commerce web application built with Next.js 16, TypeScript, and Tailwind CSS.
-Designed with clean architecture, responsive UI, and modern frontend best practices.
----
+Designed with clean architecture, responsive UI
 
-## ✨ Features
+✨ Features
 
 - 🔐 Authentication (Login / Register / Sign Out)
-- 🛒 Shopping Cart with Add / Remove items
+- 🛒 Shopping Cart with Add / Remove items)
 - 📦 Product listing with Search & Filter
 - 🗂️ Categories with dynamic routing
 - 💳 Checkout with form validation
